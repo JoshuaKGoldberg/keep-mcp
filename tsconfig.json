@@ -1,15 +1,17 @@
 {
 	"compilerOptions": {
 		"declaration": true,
+		"erasableSyntaxOnly": true,
 		"esModuleInterop": true,
 		"module": "nodenext",
 		"moduleResolution": "nodenext",
 		"noEmit": true,
+		"noUncheckedIndexedAccess": true,
 		"resolveJsonModule": true,
 		"rewriteRelativeImportExtensions": true,
 		"skipLibCheck": true,
 		"strict": true,
 		"target": "ES2023"
 	},
-	"include": ["src"]
+	"include": ["*.config.ts", "scripts", "src"]
 }

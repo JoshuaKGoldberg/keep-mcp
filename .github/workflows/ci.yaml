@@ -10,7 +10,7 @@ jobs:
       - run: pnpm build
       - parallel:
           - name: Build
-            run: node ./dist/index.mjs
+            run: node ./dist/index.js
           - name: Format Check
             run: pnpm format --list-different
           - name: Lint
